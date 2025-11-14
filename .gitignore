@@ -1,0 +1,22 @@
+# Entorno virtual
+/env/
+/venv/
+/.venv/
+
+# Base de datos local
+*.sqlite3
+*.sqlite3-journal
+
+# Archivos de Python compilados
+*.pyc
+__pycache__/
+
+# Archivos sensibles (aunque usaremos variables de entorno)
+.env
+*.local
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+.env
